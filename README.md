@@ -2,7 +2,7 @@
 
 ### Engineering Science Student @ University of Oxford (St. Edmund Hall)
 
-I am a **Civil Engineering Student** specializing in **Solid Mechanics** and **Structural Design**. My work sits at the intersection of physical engineering and software automation—building tools that make structural analysis faster, more accurate, and data-driven.
+I am a **Structural and Materials Engineering Student** specializing in **Solid Mechanics** and **Structural Design**. My work sits at the intersection of physical engineering and software automation—building tools that make structural analysis faster, more accurate, and data-driven.
 
 ---
 
@@ -14,14 +14,6 @@ I am a **Civil Engineering Student** specializing in **Solid Mechanics** and **S
 * **The Solution:** Architected a robust **Object-Oriented (OOP)** Python system to control hardware and process signals.
 * **Key Tech:** Python, Data Serialization (Parquet/JSON).
 * **Outcome:** Implemented logic-based data validation and standardized data storage for future ML analysis.
-
-#### **Computational Structural Analysis**
-* **Frame Analysis:** Modeled load testing for bridge construction using in-house frame analysis software.
-
-#### **Automation & Tools**
-* **Auto-Reels Editor:** A Python script using `moviePy` to automatically edit and format video content for Instagram Reels.
-* **Algorithmic trading:** Designed an ensemble of strategies using time series analysis applying **Pandas**
-
 ---
 
 ### Technical Stack
@@ -40,13 +32,12 @@ I am a **Civil Engineering Student** specializing in **Solid Mechanics** and **S
 ### What I'm Working on Now
 * **Physics-Informed Neural Networks (PINNs):** Developing a model for fatigue life prediction that obeys physical conservation laws.
 * **Floating Wind Turbines:** Optimizing metocean data analysis for offshore structures using Python and MATLAB.
+* * **Photonic Doppler Velocimetry:** Automation of PDV data reading algorithms
 
 ---
 
 ### Languages & Fun Facts
 * **Polyglot:** Native fluency in **English, Spanish, and Chinese**. Beginner in French & Catalan.
-* **Design Philosophy:** I have a deep interest in the intersection of artistic form and structural efficiency (e.g., Gaudí).
-* **Hobbies:** Video editing and 3D printing.
 
 ---
 <div align="center">
