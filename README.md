@@ -32,7 +32,7 @@ I am a **Structural and Materials Engineering Student** specializing in **Solid 
 ### What I'm Working on Now
 * **Physics-Informed Neural Networks (PINNs):** Developing a model for fatigue life prediction that obeys physical conservation laws.
 * **Floating Wind Turbines:** Optimizing metocean data analysis for offshore structures using Python and MATLAB.
-* * **Photonic Doppler Velocimetry:** Automation of PDV data reading algorithms
+* **Photonic Doppler Velocimetry:** Automation of PDV data reading algorithms
 
 ---
 
